@@ -1,0 +1,84 @@
+// _mixins.scss
+// Mixins y funciones reutilizables
+// Metodología ITCSS: capa Tools
+
+@use "sass:math";
+@use "sass:color";
+@use "variables" as *;
+
+// ─── Funciones ────────────────────────────────────────────────────────────────
+
+// Convierte px a rem
+@function rem($px) {
+  @return #{math.div($px, 16)}rem;
+}
+
+// Aclara un color
+@function tint($clr, $pct) {
+  @return color.mix(white, $clr, $pct);
+}
+
+// Oscurece un color
+@function shade($clr, $pct) {
+  @return color.mix(black, $clr, $pct);
+}
+
+// ─── Mixins ───────────────────────────────────────────────────────────────────
+
+// Breakpoints (mobile-first)
+@mixin respond-to($bp) {
+  @if $bp == sm {
+    @media (min-width: $bp-sm) { @content; }
+  } @else if $bp == md {
+    @media (min-width: $bp-md) { @content; }
+  } @else if $bp == lg {
+    @media (min-width: $bp-lg) { @content; }
+  } @else if $bp == xl {
+    @media (min-width: $bp-xl) { @content; }
+  }
+}
+
+// Contenedor centrado con padding lateral
+@mixin container($max: $container-max) {
+  max-width: $max;
+  padding-inline: $space-md;
+  margin-inline: auto;
+
+  @include respond-to(md) {
+    padding-inline: $space-lg;
+  }
+}
+
+// Imagen de cobertura
+@mixin cover-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+// Flexbox centrado
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+// Elemento visualmente oculto (accesibilidad)
+@mixin visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+// Truncar texto con ellipsis
+@mixin text-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

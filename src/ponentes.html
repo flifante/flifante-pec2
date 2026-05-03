@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Conoce a los ponentes de las Jornadas de Artesanía de Murcia 2025. Artesanos expertos en cerámica, esparto, bordado y más."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" type="text/css" href="./assets/styles/main.scss" />
+    <!-- do not remove this line! -->
+    <title>Ponentes — Artesanía Murcia 2025</title>
+  </head>
+  <body>
+    <!-- navbar -->
+    <include src="./views/navbar.html"></include>
+
+    <main>
+      <!-- cabecera de la página -->
+      <header class="o-section u-bg-dark u-text-white">
+        <div class="o-container">
+          <h1 class="u-text-white mt-2">Ponentes</h1>
+          <p
+            class="lead"
+            style="color: rgb(255 255 255 / 0.75); max-width: 55ch"
+          >
+            Artesanos y artesanas de toda España que comparten su oficio, su
+            historia y su visión sobre el futuro de la artesanía tradicional.
+          </p>
+        </div>
+      </header>
+
+      <!-- grid de ponentes — utilizo flexbox, sin .row ni .col-* de bootstrap -->
+      <section class="o-section">
+        <div class="o-container">
+          <div class="speakers-grid">
+            <article class="speaker-card">
+              <div class="speaker-card__image-wrapper">
+                <img
+                  src="./assets/images/ponente-maria.jpg"
+                  alt="Retrato de María Gómez Ruiz"
+                  class="speaker-card__image"
+                  width="400"
+                  height="400"
+                />
+              </div>
+              <div class="speaker-card__body">
+                <span class="speaker-card__category">Cerámica</span>
+                <h2 class="speaker-card__name">María Gómez Ruiz</h2>
+                <p class="speaker-card__role">
+                  Ceramista tradicional · Totana, Murcia
+                </p>
+                <p class="speaker-card__bio">
+                  Treinta años recuperando las técnicas de cerámica vidriada del
+                  levante murciano. Fundadora del taller El Horno de Totana,
+                  referente nacional en la conservación de la cerámica
+                  tradicional murciana.
+                </p>
+              </div>
+            </article>
+
+            <article class="speaker-card">
+              <div class="speaker-card__image-wrapper">
+                <img
+                  src="./assets/images/ponente-antonio.jpg"
+                  alt="Retrato de Antonio Navarro Pérez"
+                  class="speaker-card__image"
+                  width="400"
+                  height="400"
+                />
+              </div>
+              <div class="speaker-card__body">
+                <span class="speaker-card__category">Esparto</span>
+                <h2 class="speaker-card__name">Antonio Navarro Pérez</h2>
+                <p class="speaker-card__role">Espartero · Lorca, Murcia</p>
+                <p class="speaker-card__bio">
+                  Maestro espartero de cuarta generación. Ha documentado más de
+                  200 piezas tradicionales de esparto murciano y colabora con
+                  museos etnográficos de toda España para preservar esta
+                  artesanía.
+                </p>
+              </div>
+            </article>
+
+            <article class="speaker-card">
+              <div class="speaker-card__image-wrapper">
+                <img
+                  src="./assets/images/ponente-lucia.jpg"
+                  alt="Retrato de Lucía Fernández Soto"
+                  class="speaker-card__image"
+                  width="400"
+                  height="400"
+                />
+              </div>
+              <div class="speaker-card__body">
+                <span class="speaker-card__category">Bordado</span>
+                <h2 class="speaker-card__name">Lucía Fernández Soto</h2>
+                <p class="speaker-card__role">
+                  Bordadora · Caravaca de la Cruz, Murcia
+                </p>
+                <p class="speaker-card__bio">
+                  Especializada en el bordado de trajes de procesión y mantones
+                  regionales. Galardonada con el Premio Regional de Artesanía
+                  2022 por su labor de recuperación del bordado en seda natural.
+                </p>
+              </div>
+            </article>
+
+            <article class="speaker-card">
+              <div class="speaker-card__image-wrapper">
+                <img
+                  src="./assets/images/ponente-josemaria.jpg"
+                  alt="Retrato de José María Hernández"
+                  class="speaker-card__image"
+                  width="400"
+                  height="400"
+                />
+              </div>
+              <div class="speaker-card__body">
+                <span class="speaker-card__category">Madera</span>
+                <h2 class="speaker-card__name">José María Hernández</h2>
+                <p class="speaker-card__role">Ebanista · Cieza, Murcia</p>
+                <p class="speaker-card__bio">
+                  Artesano del mueble y la talla en madera de olivo y nogal. Su
+                  trabajo fusiona técnicas centenarias con diseño contemporáneo,
+                  exportando piezas a Europa y América Latina.
+                </p>
+              </div>
+            </article>
+
+            <article class="speaker-card">
+              <div class="speaker-card__image-wrapper">
+                <img
+                  src="./assets/images/ponente-carmen.jpg"
+                  alt="Retrato de Carmen Molina Torres"
+                  class="speaker-card__image"
+                  width="400"
+                  height="400"
+                />
+              </div>
+              <div class="speaker-card__body">
+                <span class="speaker-card__category">Cuero</span>
+                <h2 class="speaker-card__name">Carmen Molina Torres</h2>
+                <p class="speaker-card__role">Marroquinera · Murcia capital</p>
+                <p class="speaker-card__bio">
+                  Creadora de bolsos y complementos artesanales en cuero
+                  vegetal. Su colección &ldquo;Huerta&rdquo; se inspira en los
+                  patrones geométricos de la cerámica andalusí de la región
+                  murciana.
+                </p>
+              </div>
+            </article>
+
+            <article class="speaker-card">
+              <div class="speaker-card__image-wrapper">
+                <img
+                  src="./assets/images/ponente-ramon.jpg"
+                  alt="Retrato de Ramón Castillo Vera"
+                  class="speaker-card__image"
+                  width="400"
+                  height="400"
+                />
+              </div>
+              <div class="speaker-card__body">
+                <span class="speaker-card__category">Vidrio</span>
+                <h2 class="speaker-card__name">Ramón Castillo Vera</h2>
+                <p class="speaker-card__role">
+                  Vidriero artístico · Cartagena, Murcia
+                </p>
+                <p class="speaker-card__bio">
+                  Trabaja con técnicas de soplado de vidrio recuperadas del
+                  patrimonio industrial de Cartagena. Sus piezas forman parte de
+                  la colección permanente del Museo de Artes y Oficios de
+                  Murcia.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="o-section--sm u-bg-alt">
+        <div class="o-container o-container--narrow">
+          <div
+            class="alert alert-info d-flex align-items-start gap-3"
+            role="alert"
+          >
+            <i
+              class="fas fa-info-circle fa-lg mt-1 flex-shrink-0"
+              aria-hidden="true"
+            ></i>
+            <div>
+              <strong>¿Eres artesano/a y quieres participar?</strong>
+              <p class="mb-0 mt-1">
+                Las inscripciones para ponentes y expositores están abiertas
+                hasta el 15 de septiembre de 2025. Consulta las condiciones de
+                participación.
+              </p>
+            </div>
+          </div>
+          <div class="text-center mt-3">
+            <a href="./talleres.html" class="btn btn-primary"
+              >Ver programa completo de talleres</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <include src="./views/footer.html"></include>
+    <script type="module" src="./assets/scripts/main.js"></script>
+    <!-- do not remove this line! -->
+  </body>
+</html>

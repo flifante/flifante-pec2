@@ -1,0 +1,101 @@
+// _base.scss
+// Reset y estilos base del documento
+// Metodología ITCSS: capa Generic + Elements
+
+@use "variables" as *;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: $font-body;
+  font-size: $font-size-base;
+  line-height: $line-height-base;
+  color: $color-text;
+  background-color: $color-bg;
+}
+
+img,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: $font-heading;
+  font-weight: $font-weight-bold;
+  line-height: $line-height-tight;
+  color: $color-dark;
+}
+
+a {
+  color: $color-primary;
+  transition: color $transition-base;
+
+  &:hover {
+    color: $color-primary-dark;
+  }
+}
+
+p {
+  margin-block-end: $space-md;
+}
+
+blockquote {
+  margin: $space-lg 0;
+  padding: $space-md $space-lg;
+  border-inline-start: 4px solid $color-primary;
+  background-color: $color-bg-alt;
+  font-style: italic;
+  font-size: $font-size-lg;
+  color: $color-dark-mid;
+
+  cite {
+    display: block;
+    margin-block-start: $space-sm;
+    font-size: $font-size-sm;
+    font-style: normal;
+    font-weight: $font-weight-bold;
+    color: $color-primary;
+
+    &::before {
+      content: "— ";
+    }
+  }
+}
+
+figure {
+  margin: $space-lg 0;
+
+  figcaption {
+    margin-block-start: $space-sm;
+    font-size: $font-size-sm;
+    color: $color-text-muted;
+    text-align: center;
+    font-style: italic;
+  }
+}
+
+ul,
+ol {
+  padding-inline-start: $space-lg;
+  margin-block-end: $space-md;
+
+  li {
+    margin-block-end: $space-xs;
+    line-height: $line-height-loose;
+  }
+}

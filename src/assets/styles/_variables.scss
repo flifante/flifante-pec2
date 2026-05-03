@@ -1,12 +1,71 @@
-@use "sass:color";
+// _variables.scss
+// Variables globales del proyecto
+// Metodología ITCSS: capa Settings
 
-$font-family-sans-serif:
-  -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
-  Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
-$font-family-serif: "Georgia", "Times New Roman", serif;
+// ─── Colores de marca ────────────────────────────────────────────────────────
+$color-primary: #b5451b; // Terracota murciana
+$color-primary-dark: #8a3214;
+$color-primary-light: #d4764d;
+$color-secondary: #e8a838; // Ocre artesanal
+$color-secondary-dark: #c4882a;
+$color-accent: #3d6b4f; // Verde huerta murciana
 
-$uoc-corporate: #000078;
-$uoc-masterbrand: #73edff;
-$uoc-bg: color.scale($uoc-masterbrand, $lightness: 70%);
+// Neutros
+$color-dark: #1e1a17;
+$color-dark-mid: #3d3530;
+$color-mid: #7a6f68;
+$color-light-mid: #c9bcb2;
+$color-light: #f5f0ea;
+$color-white: #fffdf9;
 
-$mqMinWidth: 420px;
+// Semánticos
+$color-text: $color-dark;
+$color-text-muted: $color-mid;
+$color-bg: $color-white;
+$color-bg-alt: $color-light;
+$color-border: $color-light-mid;
+
+// ─── Tipografía ──────────────────────────────────────────────────────────────
+$font-heading: "Cormorant Garamond", georgia, serif;
+$font-body: "DM Sans", "Helvetica Neue", sans-serif;
+$font-size-xs: 0.75rem;
+$font-size-sm: 0.875rem;
+$font-size-base: 1rem;
+$font-size-lg: 1.125rem;
+$font-size-xl: 1.5rem;
+$font-size-2xl: 2rem;
+$font-size-3xl: 3rem;
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-bold: 700;
+$line-height-tight: 1.2;
+$line-height-base: 1.6;
+$line-height-loose: 1.8;
+$letter-spacing-wide: 0.1em;
+$letter-spacing-wider: 0.2em;
+
+// ─── Espaciado ────────────────────────────────────────────────────────────────
+$space-xs: 0.25rem;
+$space-sm: 0.5rem;
+$space-md: 1rem;
+$space-lg: 2rem;
+$space-xl: 4rem;
+$space-2xl: 6rem;
+
+// Bordes
+$radius-sm: 0.125rem;
+$radius-md: 0.25rem;
+$radius-lg: 0.5rem;
+
+// ─── Layout ───────────────────────────────────────────────────────────────────
+$container-max: 1200px;
+$container-narrow: 800px;
+
+// ─── Breakpoints ─────────────────────────────────────────────────────────────
+$bp-sm: 576px;
+$bp-md: 768px;
+$bp-lg: 992px;
+$bp-xl: 1200px;
+
+// ─── Transiciones ────────────────────────────────────────────────────────────
+$transition-base: 0.25s ease;

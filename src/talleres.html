@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Programa completo de talleres artesanales de las Jornadas de Artesanía de Murcia 2025. Cerámica, esparto, bordado, madera, cuero y vidrio."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" type="text/css" href="./assets/styles/main.scss" />
+    <!-- do not remove this line! -->
+    <title>Talleres — Artesanía Murcia 2025</title>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <include src="./views/navbar.html"></include>
+
+    <main>
+      <!-- HERO -->
+      <header class="workshops-hero">
+        <div class="o-container">
+          <h1 class="workshops-hero__title">Talleres Artesanales</h1>
+          <p class="workshops-hero__subtitle">
+            24 talleres prácticos · 3 días · Plazas limitadas
+          </p>
+        </div>
+      </header>
+
+      <!-- Información general -->
+      <section class="o-section--sm u-bg-alt">
+        <div class="o-container o-container--narrow">
+          <div class="accordion" id="talleres-info">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#info-inscripcion"
+                  aria-expanded="true"
+                  aria-controls="info-inscripcion"
+                >
+                  <i class="fas fa-clipboard-list me-2" aria-hidden="true"></i>
+                  Cómo inscribirse
+                </button>
+              </h2>
+              <div
+                id="info-inscripcion"
+                class="accordion-collapse collapse show"
+                data-bs-parent="#talleres-info"
+              >
+                <div class="accordion-body">
+                  <p>
+                    La inscripción a los talleres es gratuita pero obligatoria
+                    por el límite de plazas. Puedes reservar tu plaza a través
+                    de esta web hasta 48 horas antes del inicio de cada taller.
+                    En caso de no poder asistir, te pedimos que canceles tu
+                    reserva para liberar la plaza.
+                  </p>
+                  <p class="mb-0">
+                    Los talleres marcados como
+                    <span class="badge bg-danger">Completo</span> no aceptan más
+                    inscripciones, pero puedes apuntarte a la lista de espera.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#info-materiales"
+                  aria-expanded="false"
+                  aria-controls="info-materiales"
+                >
+                  <i class="fas fa-toolbox me-2" aria-hidden="true"></i>
+                  Materiales incluidos
+                </button>
+              </h2>
+              <div
+                id="info-materiales"
+                class="accordion-collapse collapse"
+                data-bs-parent="#talleres-info"
+              >
+                <div class="accordion-body">
+                  Todos los materiales necesarios para la realización de los
+                  talleres están incluidos. Tan solo necesitas ropa cómoda que
+                  no te importe manchar. Se recomienda traer delantal propio
+                  para los talleres de cerámica y pintura.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#info-edad"
+                  aria-expanded="false"
+                  aria-controls="info-edad"
+                >
+                  <i class="fas fa-child me-2" aria-hidden="true"></i>
+                  Edad mínima y accesibilidad
+                </button>
+              </h2>
+              <div
+                id="info-edad"
+                class="accordion-collapse collapse"
+                data-bs-parent="#talleres-info"
+              >
+                <div class="accordion-body">
+                  La mayoría de talleres están indicados para mayores de 12
+                  años. Los talleres etiquetados como
+                  <span class="badge bg-success">Familiar</span> son aptos desde
+                  los 6 años con supervisión de adulto. Todos los espacios del
+                  Palacio Almudí son accesibles para personas con movilidad
+                  reducida.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Programa día 1 -->
+      <section class="workshops-section o-section">
+        <div class="o-container">
+          <h2 class="mb-1">
+            <span class="badge bg-primary me-2">Viernes 17</span>
+            Tierra y Fuego — Cerámica y Alfarería
+          </h2>
+          <p class="text-muted mb-4">Sala A · Sala B · Patio central</p>
+
+          <div class="workshop-grid">
+            <article class="workshop-card">
+              <div
+                class="workshop-card__header workshop-card__header--ceramica"
+              >
+                <p class="workshop-card__day">Viernes 17 · 10:00–12:00</p>
+                <h3 class="workshop-card__title">
+                  Introducción al torno alfarero
+                </h3>
+              </div>
+              <div class="workshop-card__body">
+                <p class="workshop-card__info">
+                  <i class="fas fa-user" aria-hidden="true"></i>
+                  <span>María Gómez Ruiz</span>
+                </p>
+                <p class="workshop-card__info">
+                  <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                  <span>Sala A · Nivel inicial</span>
+                </p>
+                <p class="workshop-card__description">
+                  Aprende los movimientos básicos del torno: centrar, abrir y
+                  subir las paredes de una pieza. Crearás un pequeño cuenco que
+                  podrás llevarte a casa una vez cocido.
+                </p>
+              </div>
+              <div class="workshop-card__footer">
+                <span class="workshop-card__places">
+                  <i class="fas fa-users fa-sm" aria-hidden="true"></i>
+                  12 plazas
+                </span>
+                <a href="#inscripcion" class="btn btn-sm btn-primary"
+                  >Reservar</a
+                >
+              </div>
+            </article>
+
+            <article class="workshop-card">
+              <div
+                class="workshop-card__header workshop-card__header--ceramica"
+              >
+                <p class="workshop-card__day">Viernes 17 · 11:00–13:00</p>
+                <h3 class="workshop-card__title">
+                  Decoración con óxidos y esmaltes
+                </h3>
+              </div>
+              <div class="workshop-card__body">
+                <p class="workshop-card__info">
+                  <i class="fas fa-user" aria-hidden="true"></i>
+                  <span>María Gómez Ruiz</span>
+                </p>
+                <p class="workshop-card__info">
+                  <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                  <span>Sala B · Nivel intermedio</span>
+                </p>
+                <p class="workshop-card__description">
+                  Explora las posibilidades cromáticas de los óxidos metálicos y
+                  los esmaltes cerámicos. Decorarás una pieza de bizcocho con la
+                  paleta tradicional murciana: azul cobalto, verde manganeso y
+                  ocre.
+                </p>
+              </div>
+              <div class="workshop-card__footer">
+                <span class="workshop-card__places workshop-card__places--full">
+                  <i
+                    class="fas fa-exclamation-circle fa-sm"
+                    aria-hidden="true"
+                  ></i>
+                  Completo
+                </span>
+                <a href="#espera" class="btn btn-sm btn-outline-secondary"
+                  >Lista de espera</a
+                >
+              </div>
+            </article>
+
+            <article class="workshop-card">
+              <div
+                class="workshop-card__header workshop-card__header--ceramica"
+              >
+                <p class="workshop-card__day">Viernes 17 · 16:00–18:00</p>
+                <h3 class="workshop-card__title">
+                  Cerámica a mano alzada — familiar
+                </h3>
+              </div>
+              <div class="workshop-card__body">
+                <p class="workshop-card__info">
+                  <i class="fas fa-user" aria-hidden="true"></i>
+                  <span>Taller colectivo</span>
+                </p>
+                <p class="workshop-card__info">
+                  <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                  <span>Patio central · Para toda la familia</span>
+                </p>
+                <p class="workshop-card__description">
+                  Taller abierto de modelado a mano sin torno. Ideal para
+                  niños/as desde 6 años acompañados de un adulto. Crea tu propia
+                  figura en arcilla roja.
+                </p>
+              </div>
+              <div class="workshop-card__footer">
+                <span class="workshop-card__places">
+                  <i class="fas fa-users fa-sm" aria-hidden="true"></i>
+                  20 plazas
+                </span>
+                <a href="#inscripcion" class="btn btn-sm btn-primary"
+                  >Reservar</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Programa día 2 -->
+      <section class="workshops-section o-section u-bg-alt">
+        <div class="o-container">
+          <h2 class="mb-1">
+            <span class="badge bg-secondary me-2">Sábado 18</span>
+            Tejido y Fibra — Esparto, Bordado y Textil
+          </h2>
+          <p class="text-muted mb-4">Sala C · Sala D · Sala E</p>
+
+          <div class="workshop-grid">
+            <article class="workshop-card">
+              <div class="workshop-card__header workshop-card__header--esparto">
+                <p class="workshop-card__day">Sábado 18 · 10:00–12:30</p>
+                <h3 class="workshop-card__title">Trenzado básico de esparto</h3>
+              </div>
+              <div class="workshop-card__body">
+                <p class="workshop-card__info">
+                  <i class="fas fa-user" aria-hidden="true"></i>
+                  <span>Antonio Navarro Pérez</span>
+                </p>
+                <p class="workshop-card__info">
+                  <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                  <span>Sala C · Nivel inicial</span>
+                </p>
+                <p class="workshop-card__description">
+                  Aprende las trenzas básicas del esparto: la pleita, el
+                  esportillo y el canasto sencillo. El esparto, planta emblema
+                  de la Región de Murcia, ha sido durante siglos el material de
+                  los útiles domésticos del campo.
+                </p>
+              </div>
+              <div class="workshop-card__footer">
+                <span class="workshop-card__places">
+                  <i class="fas fa-users fa-sm" aria-hidden="true"></i>
+                  16 plazas
+                </span>
+                <a href="#inscripcion" class="btn btn-sm btn-primary"
+                  >Reservar</a
+                >
+              </div>
+            </article>
+
+            <article class="workshop-card">
+              <div class="workshop-card__header workshop-card__header--bordado">
+                <p class="workshop-card__day">Sábado 18 · 10:00–13:00</p>
+                <h3 class="workshop-card__title">Bordado en seda natural</h3>
+              </div>
+              <div class="workshop-card__body">
+                <p class="workshop-card__info">
+                  <i class="fas fa-user" aria-hidden="true"></i>
+                  <span>Lucía Fernández Soto</span>
+                </p>
+                <p class="workshop-card__info">
+                  <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                  <span>Sala D · Nivel inicial-medio</span>
+                </p>
+                <p class="workshop-card__description">
+                  Iniciación al bordado en seda con los puntos tradicionales
+                  murcianos: el punto de tallo, el punto de relleno y la
+                  aplicación de lentejuelas. Bordarás un pequeño motivo floral
+                  para llevar a casa.
+                </p>
+              </div>
+              <div class="workshop-card__footer">
+                <span class="workshop-card__places workshop-card__places--full">
+                  <i
+                    class="fas fa-exclamation-circle fa-sm"
+                    aria-hidden="true"
+                  ></i>
+                  Completo
+                </span>
+                <a href="#espera" class="btn btn-sm btn-outline-secondary"
+                  >Lista de espera</a
+                >
+              </div>
+            </article>
+
+            <article class="workshop-card">
+              <div class="workshop-card__header workshop-card__header--esparto">
+                <p class="workshop-card__day">Sábado 18 · 16:00–18:00</p>
+                <h3 class="workshop-card__title">
+                  Diseño contemporáneo con esparto
+                </h3>
+              </div>
+              <div class="workshop-card__body">
+                <p class="workshop-card__info">
+                  <i class="fas fa-user" aria-hidden="true"></i>
+                  <span>Antonio Navarro Pérez</span>
+                </p>
+                <p class="workshop-card__info">
+                  <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                  <span>Sala E · Nivel avanzado</span>
+                </p>
+                <p class="workshop-card__description">
+                  Exploración de nuevas formas y usos del esparto en el diseño
+                  de objetos contemporáneos: lámparas, complementos y piezas
+                  decorativas. Para participantes con experiencia previa en
+                  fibras.
+                </p>
+              </div>
+              <div class="workshop-card__footer">
+                <span class="workshop-card__places">
+                  <i class="fas fa-users fa-sm" aria-hidden="true"></i>
+                  10 plazas
+                </span>
+                <a href="#inscripcion" class="btn btn-sm btn-primary"
+                  >Reservar</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Programa día 3 -->
+      <section class="workshops-section o-section">
+        <div class="o-container">
+          <h2 class="mb-1">
+            <span
+              class="badge me-2"
+              style="background-color: oklch(38% 0.08 60)"
+              >Domingo 19</span
+            >
+            Madera, Cuero y Vidrio
+          </h2>
+          <p class="text-muted mb-4">Sala F · Sala G · Taller de vidrio</p>
+
+          <div class="workshop-grid">
+            <article class="workshop-card">
+              <div class="workshop-card__header workshop-card__header--madera">
+                <p class="workshop-card__day">Domingo 19 · 10:00–13:00</p>
+                <h3 class="workshop-card__title">Talla en madera de olivo</h3>
+              </div>
+              <div class="workshop-card__body">
+                <p class="workshop-card__info">
+                  <i class="fas fa-user" aria-hidden="true"></i>
+                  <span>José María Hernández</span>
+                </p>
+                <p class="workshop-card__info">
+                  <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                  <span>Sala F · Nivel inicial</span>
+                </p>
+                <p class="workshop-card__description">
+                  Aprende las técnicas básicas de talla en madera de olivo:
+                  selección de la pieza, desbaste, modelado y acabado con aceite
+                  natural. Cada participante tallará una pequeña cuchara o
+                  espátula.
+                </p>
+              </div>
+              <div class="workshop-card__footer">
+                <span class="workshop-card__places">
+                  <i class="fas fa-users fa-sm" aria-hidden="true"></i>
+                  8 plazas
+                </span>
+                <a href="#inscripcion" class="btn btn-sm btn-primary"
+                  >Reservar</a
+                >
+              </div>
+            </article>
+
+            <article class="workshop-card">
+              <div class="workshop-card__header workshop-card__header--cuero">
+                <p class="workshop-card__day">Domingo 19 · 11:00–14:00</p>
+                <h3 class="workshop-card__title">Repujado en cuero vegetal</h3>
+              </div>
+              <div class="workshop-card__body">
+                <p class="workshop-card__info">
+                  <i class="fas fa-user" aria-hidden="true"></i>
+                  <span>Carmen Molina Torres</span>
+                </p>
+                <p class="workshop-card__info">
+                  <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                  <span>Sala G · Nivel inicial</span>
+                </p>
+                <p class="workshop-card__description">
+                  Iniciación al repujado de cuero vegetal con motivos
+                  geométricos inspirados en la cerámica andalusí murciana.
+                  Crearás un marcapáginas o un colgante personalizado.
+                </p>
+              </div>
+              <div class="workshop-card__footer">
+                <span class="workshop-card__places">
+                  <i class="fas fa-users fa-sm" aria-hidden="true"></i>
+                  12 plazas
+                </span>
+                <a href="#inscripcion" class="btn btn-sm btn-primary"
+                  >Reservar</a
+                >
+              </div>
+            </article>
+
+            <article class="workshop-card">
+              <div class="workshop-card__header workshop-card__header--vidrio">
+                <p class="workshop-card__day">Domingo 19 · 16:00–18:30</p>
+                <h3 class="workshop-card__title">
+                  Fusing de vidrio: composición y color
+                </h3>
+              </div>
+              <div class="workshop-card__body">
+                <p class="workshop-card__info">
+                  <i class="fas fa-user" aria-hidden="true"></i>
+                  <span>Ramón Castillo Vera</span>
+                </p>
+                <p class="workshop-card__info">
+                  <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                  <span>Taller de vidrio · Nivel inicial</span>
+                </p>
+                <p class="workshop-card__description">
+                  Técnica de fusión de vidrio a baja temperatura. Diseñarás y
+                  montarás una pequeña composición de colores que se fundirá en
+                  el horno durante el evento y podrás recoger al día siguiente.
+                </p>
+              </div>
+              <div class="workshop-card__footer">
+                <span class="workshop-card__places">
+                  <i class="fas fa-users fa-sm" aria-hidden="true"></i>
+                  10 plazas
+                </span>
+                <a href="#inscripcion" class="btn btn-sm btn-primary"
+                  >Reservar</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- toast de notificación -->
+      <div
+        class="position-fixed bottom-0 end-0 p-3"
+        style="z-index: 11"
+        aria-live="polite"
+        aria-atomic="true"
+      >
+        <div
+          id="toast-inscripcion"
+          class="toast align-items-center text-bg-success border-0"
+          role="alert"
+        >
+          <div class="d-flex">
+            <div class="toast-body">
+              <i class="fas fa-check-circle me-2" aria-hidden="true"></i>
+              ¡Plaza reservada con éxito! Recibirás confirmación por email.
+            </div>
+            <button
+              type="button"
+              class="btn-close btn-close-white me-2 m-auto"
+              data-bs-dismiss="toast"
+              aria-label="Cerrar"
+            ></button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <include src="./views/footer.html"></include>
+    <script type="module" src="./assets/scripts/main.js"></script>
+    <!-- do not remove this line! -->
+  </body>
+</html>

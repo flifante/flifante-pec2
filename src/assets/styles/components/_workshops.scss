@@ -1,0 +1,167 @@
+// components/_workshops.scss
+// BEM blocks: .workshops-hero, .workshops-section, .workshop-grid, .workshop-card
+// Usa: oklch(), svh, dvw, clamp(), container queries
+
+@use "../variables" as *;
+@use "../mixins" as *;
+
+// Hero de talleres
+.workshops-hero {
+  min-height: 35svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: clamp(2rem, 8svh, 6rem) 1rem;
+  background-color: $color-dark;
+  color: #fffdf9;
+
+  &__title {
+    font-family: $font-heading;
+    font-size: clamp(1.75rem, 5dvw, 3.25rem);
+    line-height: $line-height-tight;
+    color: #fffdf9;
+    margin-block-end: $space-sm;
+  }
+
+  &__subtitle {
+    font-size: $font-size-lg;
+    color: rgb(255 255 255 / 0.7);
+    margin: 0;
+  }
+}
+
+// Seccion de programa de un dia
+.workshops-section {
+  container-type: inline-size;
+  container-name: workshops-section;
+}
+
+// Reticula de tarjetas
+.workshop-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $space-lg;
+  margin-block-start: $space-lg;
+
+  @container workshops-section (min-width: 600px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @container workshops-section (min-width: 900px) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+// Tarjeta de taller
+.workshop-card {
+  background-color: $color-white;
+  border: 1px solid $color-border;
+  border-radius: $radius-lg;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform $transition-base, box-shadow $transition-base;
+
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgb(30 26 23 / 0.1);
+  }
+
+  // Cabecera coloreada segun disciplina — oklch() para cada categoria
+  &__header {
+    padding: $space-md;
+    color: #fffdf9;
+
+    &--ceramica {
+      background-color: oklch(42% 0.14 30deg);
+    }
+
+    &--esparto {
+      background-color: oklch(42% 0.1 140deg);
+    }
+
+    &--bordado {
+      background-color: oklch(38% 0.1 310deg);
+    }
+
+    &--madera {
+      background-color: oklch(45% 0.1 60deg);
+    }
+
+    &--cuero {
+      background-color: oklch(35% 0.08 45deg);
+    }
+
+    &--vidrio {
+      background-color: oklch(38% 0.12 250deg);
+    }
+  }
+
+  &__day {
+    font-size: $font-size-xs;
+    font-weight: $font-weight-bold;
+    text-transform: uppercase;
+    letter-spacing: $letter-spacing-wide;
+    color: rgb(255 255 255 / 0.8);
+    margin-block-end: $space-xs;
+  }
+
+  &__title {
+    font-family: $font-heading;
+    font-size: $font-size-lg;
+    font-weight: $font-weight-bold;
+    color: #fffdf9;
+    line-height: $line-height-tight;
+    margin: 0;
+  }
+
+  &__body {
+    padding: $space-md;
+    flex: 1;
+  }
+
+  &__info {
+    display: flex;
+    align-items: center;
+    gap: $space-sm;
+    font-size: $font-size-sm;
+    color: $color-text-muted;
+    margin-block-end: $space-xs;
+
+    i {
+      color: $color-primary;
+      width: 1em;
+      text-align: center;
+    }
+  }
+
+  &__description {
+    font-size: $font-size-sm;
+    color: $color-text-muted;
+    line-height: $line-height-base;
+    margin-block: $space-sm 0;
+  }
+
+  &__footer {
+    padding: $space-sm $space-md;
+    border-block-start: 1px solid $color-border;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-sm;
+  }
+
+  &__places {
+    display: flex;
+    align-items: center;
+    gap: $space-xs;
+    font-size: $font-size-sm;
+    color: $color-text-muted;
+
+    &--full {
+      color: oklch(42% 0.18 25deg);
+      font-weight: $font-weight-bold;
+    }
+  }
+}

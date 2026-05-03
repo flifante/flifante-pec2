@@ -1,0 +1,71 @@
+// components/_navbar.scss
+// BEM block: .navbar-site
+
+@use "../variables" as *;
+@use "../mixins" as *;
+
+.navbar-site {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: $color-dark;
+  padding-block: $space-sm;
+
+  &__inner {
+    @include container;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: $space-sm;
+  }
+
+  &__brand {
+    display: flex;
+    align-items: center;
+    gap: $space-sm;
+    text-decoration: none;
+    color: $color-white;
+    font-family: $font-heading;
+    font-weight: $font-weight-bold;
+    font-size: $font-size-lg;
+
+    &:hover {
+      color: $color-secondary;
+    }
+  }
+
+  &__nav {
+    display: flex;
+    align-items: center;
+    gap: $space-md;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    @media (max-width: #{$bp-md - 1px}) {
+      width: 100%;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: $space-xs;
+    }
+  }
+
+  &__link {
+    color: rgb(255 255 255 / 0.8);
+    text-decoration: none;
+    font-size: $font-size-sm;
+    letter-spacing: $letter-spacing-wide;
+    text-transform: uppercase;
+    padding-block: $space-xs;
+    border-block-end: 2px solid transparent;
+    transition: color $transition-base, border-color $transition-base;
+
+    &:hover,
+    &--active {
+      color: $color-secondary;
+      border-block-end-color: $color-secondary;
+    }
+  }
+}

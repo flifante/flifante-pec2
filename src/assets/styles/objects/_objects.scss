@@ -1,0 +1,50 @@
+// objects/_objects.scss
+// Patrones de layout reutilizables (ITCSS: capa Objects)
+// Sin opinión visual — solo estructura
+
+@use "../variables" as *;
+@use "../mixins" as *;
+
+// Contenedor centrado con max-width
+.o-container {
+  @include container;
+
+  &--narrow {
+    @include container($container-narrow);
+  }
+}
+
+// Sección con padding vertical consistente
+.o-section {
+  padding-block: $space-xl;
+
+  &--sm {
+    padding-block: $space-lg;
+  }
+
+  &--lg {
+    padding-block: $space-2xl;
+  }
+}
+
+// Utilidades de fondo (aquí, no en trumps, para mayor simplicidad)
+.u-bg-alt {
+  background-color: $color-bg-alt;
+}
+
+// Utilidades de color adicionales
+.u-bg-dark {
+  background-color: $color-dark;
+}
+
+.u-text-white {
+  color: $color-white !important;
+}
+
+// Cluster — fila de elementos con gap (filtros, tags...)
+.o-cluster {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-sm;
+  align-items: center;
+}

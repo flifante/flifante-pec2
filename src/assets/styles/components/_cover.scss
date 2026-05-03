@@ -1,0 +1,205 @@
+// components/_cover.scss
+// BEM block: .cover
+// Portada tipo poster con CSS Grid.
+// Usa @supports para fallback Flexbox en navegadores sin Grid.
+// Usa container queries y @layer (cascade layers).
+
+@use "../variables" as *;
+@use "../mixins" as *;
+@layer base, components, utilities;
+
+@layer components {
+  .cover {
+    container-type: inline-size;
+    container-name: cover;
+    position: relative;
+    min-height: 100svh;
+    background-color: $color-dark;
+    color: $color-white;
+    overflow: hidden;
+
+    // Fallback Flexbox para navegadores sin CSS Grid
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: $space-xl $space-md;
+
+    &__bg-image {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+
+      img {
+        @include cover-image;
+
+        filter: brightness(0.3) saturate(0.8);
+      }
+
+      &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(to bottom, rgb(0 0 0 / 0.3) 0%, rgb(0 0 0 / 0.1) 100%);
+        z-index: 1;
+      }
+    }
+
+    &__content {
+      position: relative;
+      z-index: 1;
+      padding: $space-lg;
+    }
+
+    &__label {
+      font-size: $font-size-sm;
+      text-transform: uppercase;
+      letter-spacing: $letter-spacing-wider;
+      color: $color-secondary;
+      margin-block-end: $space-sm;
+    }
+
+    &__title {
+      font-family: $font-heading;
+      font-size: clamp(2.5rem, 8vw, 6rem);
+      line-height: $line-height-tight;
+      color: $color-white;
+      margin-block-end: $space-md;
+    }
+
+    &__title--accent {
+      color: $color-secondary;
+    }
+
+    &__subtitle {
+      font-size: $font-size-xl;
+      color: rgb(255 255 255 / 0.75);
+      max-width: 40ch;
+      margin-inline: auto;
+      margin-block-end: $space-lg;
+    }
+
+    &__date-badge {
+      display: inline-block;
+      background-color: $color-primary;
+      color: $color-white;
+      font-weight: $font-weight-bold;
+      font-size: $font-size-sm;
+      letter-spacing: $letter-spacing-wide;
+      text-transform: uppercase;
+      padding: $space-sm $space-lg;
+      margin-block-end: $space-lg;
+    }
+
+    &__cta {
+      display: flex;
+      gap: $space-sm;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    // Container query: ajuste barra inferior en pantallas anchas
+    @container cover (min-width: 900px) {
+      .cover-footer-bar {
+        justify-content: center;
+        gap: $space-2xl;
+      }
+    }
+
+    // Version CSS Grid con @supports
+    @supports (display: grid) {
+      display: grid;
+      grid-template: "content" 1fr "footer-bar" auto / 1fr;
+      text-align: start;
+      padding: 0;
+
+      @include respond-to(lg) {
+        grid-template: "sidebar content" 1fr "footer-bar footer-bar" auto / 220px 1fr;
+      }
+
+      .cover__content {
+        grid-area: content;
+        padding: $space-xl $space-lg;
+        align-self: center;
+      }
+
+      .cover__subtitle {
+        margin-inline: 0;
+      }
+
+      .cover__cta {
+        justify-content: flex-start;
+      }
+    }
+  }
+
+  // Barra inferior con datos del evento
+  .cover-footer-bar {
+    grid-area: footer-bar;
+    background-color: rgb(255 255 255 / 0.08);
+    backdrop-filter: blur(4px);
+    padding: $space-md $space-lg;
+    display: flex;
+    flex-wrap: wrap;
+    gap: $space-md;
+    align-items: center;
+    justify-content: center;
+
+    @supports (display: grid) {
+      justify-content: center;
+      gap: $space-md;
+    }
+
+    &__item {
+      display: flex;
+      align-items: center;
+      gap: $space-sm;
+      font-size: $font-size-sm;
+      color: rgb(255 255 255 / 0.8);
+
+      i {
+        color: $color-secondary;
+      }
+    }
+  }
+
+  // Sidebar izquierda (estadisticas, solo con Grid en pantallas grandes)
+  .cover-sidebar {
+    grid-area: sidebar;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: $space-lg;
+    padding: $space-lg;
+
+    @supports (display: grid) {
+      @include respond-to(lg) {
+        display: flex;
+      }
+    }
+
+    &__stat {
+      text-align: center;
+    }
+
+    &__stat-number {
+      display: block;
+      font-family: $font-heading;
+      font-size: $font-size-3xl;
+      font-weight: $font-weight-bold;
+      color: $color-secondary;
+      line-height: 1;
+    }
+
+    &__stat-label {
+      display: block;
+      font-size: $font-size-xs;
+      text-transform: uppercase;
+      letter-spacing: $letter-spacing-wide;
+      color: rgb(255 255 255 / 0.6);
+    }
+  }
+
+}

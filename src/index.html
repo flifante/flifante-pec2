@@ -1,34 +1,206 @@
 <!doctype html>
-
-<html>
+<html lang="es">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Jornadas de Artesanía de la Región de Murcia 2025. Charlas, talleres y exposiciones de artesanía tradicional murciana."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" type="text/css" href="./assets/styles/main.scss" />
     <!-- do not remove this line! -->
-    <title>UOC Boilerplate</title>
+    <title>
+      Artesanía Murcia 2025 — Jornadas de Artesanía de la Región de Murcia
+    </title>
   </head>
   <body>
-    <div class="uoc-container">
-      <picture>
-        <source
-          srcset="./assets/images/logo.png?as=webp&width=350"
-          type="image/webp"
-        />
-        <img
-          src="./assets/images/logo.png?width=350"
-          alt="Universitat Oberta de Catalunya"
-          class="uoc-logo"
-        />
-      </picture>
-      <h1 class="uoc-title">Hello, UOC!</h1>
-      <p>
-        This is a starter template for the Advanced HTML and CSS Tools courses
-        from the Master's Program in Multimedia Applications and the Master's
-        Program in Web App and Website Development at the Universitat Oberta de
-        Catalunya.
-      </p>
-    </div>
+    <!-- navbar -->
+    <include src="./views/navbar.html"></include>
+
+    <main>
+      <section class="cover" aria-label="Portada de las Jornadas">
+        <!-- Imagen de fondo -->
+        <div class="cover__bg-image" aria-hidden="true">
+          <img
+            src="./assets/images/cover-bg.jpg"
+            alt=""
+            style="width: 100%; height: 100%; object-fit: cover; opacity: 0.4"
+          />
+        </div>
+
+        <aside class="cover-sidebar" aria-hidden="true">
+          <div class="cover-sidebar__stat">
+            <span class="cover-sidebar__stat-number">18</span>
+            <span class="cover-sidebar__stat-label">Ponentes</span>
+          </div>
+          <div class="cover-sidebar__stat">
+            <span class="cover-sidebar__stat-number">24</span>
+            <span class="cover-sidebar__stat-label">Talleres</span>
+          </div>
+          <div class="cover-sidebar__stat">
+            <span class="cover-sidebar__stat-number">3</span>
+            <span class="cover-sidebar__stat-label">Días</span>
+          </div>
+        </aside>
+
+        <!-- Contenido central -->
+        <div class="cover__content">
+          <p class="cover__label">
+            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+            Murcia · Palacio Almudí
+          </p>
+
+          <div class="cover__date-badge">17, 18 y 19 de octubre de 2025</div>
+
+          <h1 class="cover__title">
+            <span class="cover__title--accent">Jornadas de</span><br />
+            <span class="cover__title--accent">Artesanía</span><br />
+            <span class="cover__title--accent">de Murcia</span>
+          </h1>
+
+          <p class="cover__subtitle">
+            Tres días de charlas, talleres y exposiciones para poner en valor
+            los oficios artesanales de la Región de Murcia.
+          </p>
+
+          <div class="cover__cta">
+            <a href="./talleres.html" class="btn btn-primary btn-lg">
+              <i class="fas fa-hands" aria-hidden="true"></i>
+              Ver talleres
+            </a>
+            <a href="./articulo.html" class="btn btn-outline-light btn-lg">
+              Saber más
+            </a>
+          </div>
+        </div>
+
+        <!-- Barra inferior -->
+        <div
+          class="cover-footer-bar"
+          role="complementary"
+          aria-label="Datos clave del evento"
+        >
+          <div class="cover-footer-bar__item">
+            <i class="fas fa-calendar-alt" aria-hidden="true"></i>
+            <span>17–19 oct. 2025</span>
+          </div>
+          <div class="cover-footer-bar__item">
+            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+            <span>Palacio Almudí, Murcia</span>
+          </div>
+          <div class="cover-footer-bar__item">
+            <i class="fas fa-ticket-alt" aria-hidden="true"></i>
+            <span>Entrada gratuita</span>
+          </div>
+          <div class="cover-footer-bar__item">
+            <i class="fas fa-users" aria-hidden="true"></i>
+            <span>+500 asistentes esperados</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- sección de presentación -->
+      <section class="o-section u-bg-alt" aria-label="Presentación del evento">
+        <div class="o-container">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+              <h2>¿Qué son las Jornadas de Artesanía de Murcia?</h2>
+              <p class="lead">
+                Un encuentro único donde artesanos, creadores y público general
+                comparten la pasión por los oficios tradicionales de la región.
+              </p>
+              <p>
+                Durante tres días, el Palacio Almudí de Murcia se convierte en
+                un espacio de intercambio, aprendizaje y creación. Contaremos
+                con expertos en cerámica tradicional, esparto, bordado, trabajo
+                en madera y mucho más.
+              </p>
+              <p>
+                El evento está organizado en colaboración con el Ayuntamiento de
+                Murcia y cuenta con el apoyo de diversas asociaciones
+                artesanales de la región.
+              </p>
+              <a href="./articulo.html" class="btn btn-primary"
+                >Leer más sobre las Jornadas</a
+              >
+            </div>
+            <div class="col-lg-6">
+              <div class="row g-3">
+                <div class="col-6">
+                  <div class="card h-100 text-center p-3">
+                    <i
+                      class="fas fa-microphone fa-2x text-primary mb-2"
+                      aria-hidden="true"
+                    ></i>
+                    <h3 class="h5">Charlas</h3>
+                    <p class="small text-muted mb-0">
+                      Conferencias de artesanos de toda España
+                    </p>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="card h-100 text-center p-3">
+                    <i
+                      class="fas fa-hands fa-2x text-primary mb-2"
+                      aria-hidden="true"
+                    ></i>
+                    <h3 class="h5">Talleres</h3>
+                    <p class="small text-muted mb-0">
+                      Aprende técnicas artesanales de primera mano
+                    </p>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="card h-100 text-center p-3">
+                    <i
+                      class="fas fa-store fa-2x text-primary mb-2"
+                      aria-hidden="true"
+                    ></i>
+                    <h3 class="h5">Mercado</h3>
+                    <p class="small text-muted mb-0">
+                      Más de 40 puestos de artesanía local
+                    </p>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="card h-100 text-center p-3">
+                    <i
+                      class="fas fa-child fa-2x text-primary mb-2"
+                      aria-hidden="true"
+                    ></i>
+                    <h3 class="h5">Familiar</h3>
+                    <p class="small text-muted mb-0">
+                      Actividades para todas las edades
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA FINAL -->
+      <section class="o-section bg-primary u-text-white text-center">
+        <div class="o-container o-container--narrow">
+          <h2 class="u-text-white">¿Quieres participar?</h2>
+          <p class="lead" style="color: rgba(255, 255, 255, 0.75)">
+            Los talleres tienen plazas limitadas. Reserva la tuya antes de que
+            se agoten.
+          </p>
+          <a href="./talleres.html" class="btn btn-secondary btn-lg mt-2"
+            >Ver disponibilidad de talleres</a
+          >
+        </div>
+      </section>
+    </main>
+
     <include src="./views/footer.html"></include>
     <script type="module" src="./assets/scripts/main.js"></script>
     <!-- do not remove this line! -->

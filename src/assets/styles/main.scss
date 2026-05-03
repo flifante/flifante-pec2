@@ -1,20 +1,28 @@
-/**
- * Use this file to import partials.
- * Do not include SCSS code in this file.
- */
+// main.scss
+// Punto de entrada ITCSS (Inverted Triangle CSS)
+// Orden: Settings → Tools → Generic/Base → Dependencies → Components → Layout
 
-/**
- * Import dependencies
- */
+// 1. Settings — variables globales (colores, tipografia, espaciado)
+@use "variables" as *;
+
+// 2. Tools — funciones y mixins reutilizables
+@use "mixins" as *;
+
+// 3. Dependencies — Bootstrap (con overrides) + FontAwesome
 @use "dependencies";
 
-/**
- * Import layouts
- * It's a best practice to use a different partial for each page
- */
+// 4. Generic / Base — reset, estilos de elementos HTML
+@use "base";
 
-@use "layouts/home";
+// 5. Objects — patrones de layout reutilizables
+@use "objects/objects";
 
-/**
- * Do NOT include anything else in this file!
- */
+// 6. Components — bloques BEM de cada seccion
+@use "components/navbar";
+@use "components/cover";
+@use "components/speakers";
+@use "components/article";
+@use "components/workshops";
+
+// 7. Layout — footer y otros contenedores globales
+@use "layout/footer";

@@ -1,0 +1,113 @@
+// layout/_footer.scss
+// BEM block: .site-footer
+
+@use "../variables" as *;
+@use "../mixins" as *;
+
+.site-footer {
+  background-color: $color-dark;
+  color: rgb(255 255 255 / 0.75);
+  padding-block: $space-xl;
+
+  &__inner {
+    @include container;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: $space-lg;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  &__brand {
+    flex: 1 1 200px;
+
+    &-name {
+      font-family: $font-heading;
+      font-size: $font-size-lg;
+      font-weight: $font-weight-bold;
+      color: $color-white;
+      margin-block-end: $space-xs;
+    }
+
+    &-tagline {
+      font-size: $font-size-sm;
+      color: rgb(255 255 255 / 0.55);
+      margin: 0;
+    }
+  }
+
+  &__col {
+    flex: 1 1 160px;
+
+    &-title {
+      font-size: $font-size-sm;
+      font-weight: $font-weight-bold;
+      text-transform: uppercase;
+      letter-spacing: $letter-spacing-wide;
+      color: $color-secondary;
+      margin-block-end: $space-sm;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+
+      li {
+        margin-block-end: $space-xs;
+      }
+    }
+
+    a {
+      font-size: $font-size-sm;
+      color: rgb(255 255 255 / 0.65);
+      text-decoration: none;
+      transition: color $transition-base;
+
+      &:hover {
+        color: $color-secondary;
+      }
+    }
+  }
+
+  &__social {
+    display: flex;
+    gap: $space-sm;
+    margin-block-start: $space-sm;
+
+    a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 2rem;
+      height: 2rem;
+      border-radius: 50%;
+      background-color: rgb(255 255 255 / 0.1);
+      color: $color-white;
+      font-size: $font-size-sm;
+      text-decoration: none;
+      transition: background-color $transition-base, color $transition-base;
+
+      &:hover {
+        background-color: $color-primary;
+        color: $color-white;
+      }
+    }
+  }
+
+  &__bottom {
+    @include container;
+
+    margin-block-start: $space-lg;
+    padding-block-start: $space-md;
+    border-block-start: 1px solid rgb(255 255 255 / 0.1);
+    display: flex;
+    flex-wrap: wrap;
+    gap: $space-sm;
+    align-items: center;
+    justify-content: space-between;
+    font-size: $font-size-xs;
+    color: rgb(255 255 255 / 0.45);
+  }
+}

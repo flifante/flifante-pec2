@@ -1,0 +1,177 @@
+// components/_article.scss
+// BEM block: .article
+// Usa pseudoclases funcionales: :has(), :is(), :where()
+// Usa @layer (cascade layers) y container queries.
+
+@use "../variables" as *;
+@use "../mixins" as *;
+
+// Declaración de capas para la página de artículo
+@layer base, components, utilities;
+
+@layer components {
+  .article {
+    container-type: inline-size;
+    container-name: article;
+
+    &__hero {
+      width: 100%;
+      aspect-ratio: 16 / 7;
+      overflow: hidden;
+      margin-block-end: $space-lg;
+
+      img {
+        @include cover-image;
+      }
+    }
+
+    &__meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: $space-sm;
+      margin-block-end: $space-md;
+      max-width: 75ch;
+      margin-inline: auto;
+    }
+
+    &__category {
+      font-size: $font-size-xs;
+      font-weight: $font-weight-bold;
+      text-transform: uppercase;
+      letter-spacing: $letter-spacing-wider;
+      color: $color-white;
+      background-color: $color-primary;
+      padding: 0.25rem 0.75rem;
+    }
+
+    &__date,
+    &__author {
+      font-size: $font-size-sm;
+      color: $color-text-muted;
+    }
+
+    &__author::before {
+      content: "Por ";
+    }
+
+    &__title {
+      font-family: $font-heading;
+      font-size: clamp(1.75rem, 4vw, 3rem);
+      line-height: $line-height-tight;
+      color: $color-dark;
+      margin-block-end: $space-md;
+      max-width: 75ch;
+      margin-inline: auto;
+    }
+
+    &__lead {
+      font-size: $font-size-lg;
+      line-height: $line-height-loose;
+      color: $color-dark-mid;
+      border-inline-start: 3px solid $color-secondary;
+      padding-inline-start: $space-md;
+      margin-block-end: $space-xl;
+      max-width: 75ch;
+      margin-inline: auto;
+    }
+
+    &__body {
+      max-width: 75ch;
+      margin-inline: auto;
+    }
+
+    // :is() — aplica estilos a h2 y h3 sin repetir código
+    &__body :is(h2, h3) {
+      font-family: $font-heading;
+      color: $color-dark;
+      margin-block: $space-lg $space-sm;
+    }
+
+    &__body h2 {
+      font-size: $font-size-2xl;
+      border-block-end: 2px solid $color-secondary;
+      padding-block-end: $space-xs;
+    }
+
+    &__body h3 {
+      font-size: $font-size-xl;
+      color: $color-primary;
+    }
+
+    // :where() — estilos a listas sin aumentar especificidad
+    &__body :where(ul, ol) {
+      background-color: $color-bg-alt;
+      padding: $space-md $space-md $space-md $space-xl;
+      border-radius: $radius-md;
+      border-inline-start: 3px solid $color-accent;
+      margin-block-end: $space-lg;
+    }
+
+    // :has() — si el artículo contiene imagen de bloque, ajusta el espaciado del body
+    &:has(.article__image-full) &__body {
+      padding-block-start: $space-md;
+    }
+
+    &__image-full {
+      width: 100%;
+      margin-block: $space-xl;
+
+      img {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+      }
+    }
+
+    &__image-inline {
+      margin-block: $space-lg;
+
+      img {
+        width: 100%;
+        border-radius: $radius-lg;
+      }
+    }
+
+    // Container query: en pantallas anchas, imagen inline flota a la derecha
+    @container article (min-width: 650px) {
+      .article__image-inline {
+        float: right;
+        width: 45%;
+        margin-inline-start: $space-lg;
+        margin-block-start: 0;
+      }
+    }
+
+    // Intro en dos columnas — h2 grande izq + párrafos dcha (escritorio)
+    &__intro-cols {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: $space-lg;
+      margin-block-end: $space-xl;
+      max-width: 75ch;
+      margin-inline: auto;
+
+      @include respond-to(lg) {
+        grid-template-columns: 1fr 1fr;
+        gap: $space-xl;
+        align-items: start;
+        max-width: 100%;
+      }
+    }
+
+    &__intro-heading {
+      font-family: $font-heading;
+      font-size: clamp(1.4rem, 2.5vw, 2rem);
+      color: $color-dark;
+      line-height: $line-height-tight;
+      margin: 0;
+
+      @include respond-to(lg) {
+        position: sticky;
+        top: $space-xl;
+      }
+    }
+
+  }
+}

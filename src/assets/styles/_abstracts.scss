@@ -1,0 +1,11 @@
+// =============================================================================
+// ABSTRACTS — Punto de entrada único para settings y tools.
+// Todos los componentes hacen @use "../abstracts" as * para acceder
+// a variables, mixins y funciones sin prefijo de namespace.
+// =============================================================================
+
+@forward "01-settings/settings.colors";
+@forward "01-settings/settings.typography";
+@forward "01-settings/settings.spacing";
+@forward "02-tools/tools.mixins";
+@forward "02-tools/tools.functions";

@@ -1,7 +1,44 @@
-/**
- * Import any npm dependencies in this file
- * see commented examples below
- */
+// _dependencies.scss
+// Dependencias externas npm
+// Metodología ITCSS: capa Generic (parte superior)
 
-// @import "some-node-module";
-// @import "@some-company/some-node-module";
+// ─── Bootstrap 5 — personalizado con variables Sass ──────────────────────────
+// Las variables con !default de Bootstrap quedan sobreescritas aquí,
+// antes de que se cargue el resto del framework.
+// Documentación: https://getbootstrap.com/docs/5.3/customize/sass/
+
+// Colores de marca
+$primary: #b5451b;
+$secondary: #e8a838;
+$success: #3d6b4f;
+$dark: #1e1a17;
+$light: #f5f0ea;
+
+// Tipografía
+$font-family-sans-serif: ("Segoe UI", system-ui, -apple-system, sans-serif);
+$headings-font-family: ("Georgia", "Times New Roman", serif);
+$headings-font-weight: 700;
+
+// Botones — sin border-radius, peso bold
+$btn-border-radius: 0;
+$btn-border-radius-sm: 0;
+$btn-border-radius-lg: 0;
+$btn-font-weight: 700;
+$btn-padding-x: 2rem;
+$btn-padding-y: 0.75rem;
+
+// Badges — sin border-radius
+$badge-border-radius: 0;
+$badge-font-weight: 700;
+
+// Border radius global
+$border-radius: 0.25rem;
+$border-radius-lg: 0.5rem;
+$border-radius-sm: 0.125rem;
+
+// Importación del Sass de Bootstrap (después de los overrides)
+@import "bootstrap/scss/bootstrap";
+
+// ─── FontAwesome — iconografía vectorial ─────────────────────────────────────
+// Dependencia adicional: proporciona iconos para navbar, footer, talleres, etc.
+@import "npm:@fortawesome/fontawesome-free/css/all.css";

@@ -1,0 +1,27 @@
+{
+  "extends": ["stylelint-config-standard-scss"],
+  "plugins": ["stylelint-selector-bem-pattern"],
+  "rules": {
+    "plugin/selector-bem-pattern": {
+      "preset": "bem"
+    },
+    "selector-class-pattern": [
+      "^(is-|has-|js-)?[a-z][a-z0-9]*(-[a-z0-9]+)*(__[a-z0-9]+(-[a-z0-9]+)*)?(--[a-z0-9]+(-[a-z0-9]+)*)?$",
+      {
+        "message": "BEM: usa bloque__elemento--modificador en minúsculas con guiones"
+      }
+    ],
+    "scss/at-rule-no-unknown": true,
+    "color-named": "never",
+    "declaration-block-no-duplicate-properties": true,
+    "no-duplicate-selectors": true,
+    "scss/dollar-variable-pattern": "^[a-z][a-z0-9-]*$",
+    "property-no-vendor-prefix": null,
+    "alpha-value-notation": "number",
+    "color-function-notation": "modern",
+    "scss/no-global-function-names": null,
+    "import-notation": null,
+    "media-feature-range-notation": null,
+    "no-descending-specificity": null
+  }
+}
