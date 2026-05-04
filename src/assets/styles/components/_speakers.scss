@@ -1,17 +1,17 @@
 // components/_speakers.scss
 // BEM block: .speaker-card
-// Retícula Flex (sin usar .row ni .col-* de Bootstrap).
+// Grid Flex (sin usar .row ni .col-* de Bootstrap).
 // Usa container queries.
 
 @use "../variables" as *;
 @use "../mixins" as *;
 
-// El contenedor de la retícula es el contexto del container query
+// El contenedor del grid es el contexto del container query
 .speakers-grid {
   container-type: inline-size;
   container-name: speakers-grid;
 
-  // Flex sin .row/.col-* de Bootstrap (según enunciado)
+  // Flex sin .row/.col-* de Bootstrap
   display: flex;
   flex-wrap: wrap;
   gap: $space-lg;
@@ -27,7 +27,9 @@
   border: 1px solid $color-border;
   border-radius: $radius-lg;
   overflow: hidden;
-  transition: transform $transition-base, box-shadow $transition-base;
+  transition:
+    transform $transition-base,
+    box-shadow $transition-base;
 
   &:hover {
     transform: translateY(-4px);
@@ -89,7 +91,7 @@
     margin: 0;
   }
 
-  // Container query: tarjeta ancha → más padding
+  // Container query: tarjeta ancha, más padding
   @container speaker-card (min-width: 300px) {
     .speaker-card__body {
       padding: $space-lg;
@@ -97,7 +99,7 @@
   }
 }
 
-// Container queries sobre la retícula completa
+// Container queries sobre el grid
 @container speakers-grid (min-width: 640px) {
   .speaker-card {
     flex: 1 1 calc(50% - #{$space-lg});

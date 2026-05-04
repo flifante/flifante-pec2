@@ -1,12 +1,10 @@
 // components/_article.scss
-// BEM block: .article
-// Usa pseudoclases funcionales: :has(), :is(), :where()
-// Usa @layer (cascade layers) y container queries.
+// Artículo editorial — usa :has(), :is(), :where() y @layer
 
 @use "../variables" as *;
 @use "../mixins" as *;
 
-// Declaración de capas para la página de artículo
+// Capas de cascada
 @layer base, components, utilities;
 
 @layer components {
@@ -172,6 +170,5 @@
         top: $space-xl;
       }
     }
-
   }
 }

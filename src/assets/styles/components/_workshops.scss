@@ -1,6 +1,5 @@
 // components/_workshops.scss
-// BEM blocks: .workshops-hero, .workshops-section, .workshop-grid, .workshop-card
-// Usa: oklch(), svh, dvw, clamp(), container queries
+// Talleres — tarjetas con container queries y colores oklch()
 
 @use "../variables" as *;
 @use "../mixins" as *;
@@ -31,13 +30,13 @@
   }
 }
 
-// Seccion de programa de un dia
+// Sección de programa diario
 .workshops-section {
   container-type: inline-size;
   container-name: workshops-section;
 }
 
-// Reticula de tarjetas
+// Rejilla de tarjetas
 .workshop-grid {
   display: grid;
   grid-template-columns: 1fr;

@@ -60,7 +60,9 @@
     text-transform: uppercase;
     padding-block: $space-xs;
     border-block-end: 2px solid transparent;
-    transition: color $transition-base, border-color $transition-base;
+    transition:
+      color $transition-base,
+      border-color $transition-base;
 
     &:hover,
     &--active {

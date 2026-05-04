@@ -1,8 +1,7 @@
 // _variables.scss
-// Variables globales del proyecto
-// Metodología ITCSS: capa Settings
+// Variables globales: colores, tipografía, espaciado, breakpoints
 
-// ─── Colores de marca ────────────────────────────────────────────────────────
+// Colores de marca
 $color-primary: #b5451b; // Terracota murciana
 $color-primary-dark: #8a3214;
 $color-primary-light: #d4764d;
@@ -25,7 +24,7 @@ $color-bg: $color-white;
 $color-bg-alt: $color-light;
 $color-border: $color-light-mid;
 
-// ─── Tipografía ──────────────────────────────────────────────────────────────
+// Tipografía
 $font-heading: "Cormorant Garamond", georgia, serif;
 $font-body: "DM Sans", "Helvetica Neue", sans-serif;
 $font-size-xs: 0.75rem;
@@ -44,7 +43,7 @@ $line-height-loose: 1.8;
 $letter-spacing-wide: 0.1em;
 $letter-spacing-wider: 0.2em;
 
-// ─── Espaciado ────────────────────────────────────────────────────────────────
+// Espaciado
 $space-xs: 0.25rem;
 $space-sm: 0.5rem;
 $space-md: 1rem;
@@ -57,15 +56,15 @@ $radius-sm: 0.125rem;
 $radius-md: 0.25rem;
 $radius-lg: 0.5rem;
 
-// ─── Layout ───────────────────────────────────────────────────────────────────
+// Layout
 $container-max: 1200px;
 $container-narrow: 800px;
 
-// ─── Breakpoints ─────────────────────────────────────────────────────────────
+// Breakpoints
 $bp-sm: 576px;
 $bp-md: 768px;
 $bp-lg: 992px;
 $bp-xl: 1200px;
 
-// ─── Transiciones ────────────────────────────────────────────────────────────
+// Transiciones
 $transition-base: 0.25s ease;

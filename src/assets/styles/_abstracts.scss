@@ -1,11 +1,5 @@
-// =============================================================================
-// ABSTRACTS — Punto de entrada único para settings y tools.
-// Todos los componentes hacen @use "../abstracts" as * para acceder
-// a variables, mixins y funciones sin prefijo de namespace.
-// =============================================================================
+// _abstracts.scss
+// Re-exporta variables y mixins para que los componentes puedan importarlos
 
-@forward "01-settings/settings.colors";
-@forward "01-settings/settings.typography";
-@forward "01-settings/settings.spacing";
-@forward "02-tools/tools.mixins";
-@forward "02-tools/tools.functions";
+@forward "variables";
+@forward "mixins";

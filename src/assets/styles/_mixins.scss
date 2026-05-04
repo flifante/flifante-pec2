@@ -1,12 +1,11 @@
 // _mixins.scss
-// Mixins y funciones reutilizables
-// Metodología ITCSS: capa Tools
+// Funciones y mixins reutilizables
 
 @use "sass:math";
 @use "sass:color";
 @use "variables" as *;
 
-// ─── Funciones ────────────────────────────────────────────────────────────────
+// Funciones
 
 // Convierte px a rem
 @function rem($px) {
@@ -23,18 +22,26 @@
   @return color.mix(black, $clr, $pct);
 }
 
-// ─── Mixins ───────────────────────────────────────────────────────────────────
+// Mixins
 
 // Breakpoints (mobile-first)
 @mixin respond-to($bp) {
   @if $bp == sm {
-    @media (min-width: $bp-sm) { @content; }
+    @media (min-width: $bp-sm) {
+      @content;
+    }
   } @else if $bp == md {
-    @media (min-width: $bp-md) { @content; }
+    @media (min-width: $bp-md) {
+      @content;
+    }
   } @else if $bp == lg {
-    @media (min-width: $bp-lg) { @content; }
+    @media (min-width: $bp-lg) {
+      @content;
+    }
   } @else if $bp == xl {
-    @media (min-width: $bp-xl) { @content; }
+    @media (min-width: $bp-xl) {
+      @content;
+    }
   }
 }
 
@@ -49,7 +56,7 @@
   }
 }
 
-// Imagen de cobertura
+// Imagen de portada (object-fit cover)
 @mixin cover-image {
   width: 100%;
   height: 100%;

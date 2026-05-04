@@ -1,8 +1,5 @@
 // components/_cover.scss
-// BEM block: .cover
-// Portada tipo poster con CSS Grid.
-// Usa @supports para fallback Flexbox en navegadores sin Grid.
-// Usa container queries y @layer (cascade layers).
+// Portada — CSS Grid con fallback Flexbox via @supports
 
 @use "../variables" as *;
 @use "../mixins" as *;
@@ -41,7 +38,11 @@
         content: "";
         position: absolute;
         inset: 0;
-        background: linear-gradient(to bottom, rgb(0 0 0 / 0.3) 0%, rgb(0 0 0 / 0.1) 100%);
+        background: linear-gradient(
+          to bottom,
+          rgb(0 0 0 / 0.3) 0%,
+          rgb(0 0 0 / 0.1) 100%
+        );
         z-index: 1;
       }
     }
@@ -201,5 +202,4 @@
       color: rgb(255 255 255 / 0.6);
     }
   }
-
 }
